@@ -1,0 +1,6 @@
+10 LET t = 1
+20 IF t=1 THEN 35
+30 END
+35 PRINT t+a
+35
+40 PRINT t+as
